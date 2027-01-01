@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 290" role="img" aria-label="Illustration of a developer working at a laptop">
+<style>.b{opacity:0;animation:b 9s infinite}.b1{opacity:1}.b2{animation-delay:3s}.b3{animation-delay:6s}@keyframes b{0%{opacity:0}4%,31%{opacity:1}35%,100%{opacity:0}}.h{animation:h .5s infinite alternate ease-in-out}.h2{animation-delay:.25s}@keyframes h{to{transform:translateY(-3px)}}.e{animation:e 4.5s infinite;transform-origin:185px 133px}@keyframes e{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}@media (prefers-reduced-motion:reduce){.b,.h,.e{animation:none}}</style>
+<rect width="370" height="290" rx="8" fill="#FFE2D6"/>
+<circle cx="185" cy="152" r="112" fill="#F4A28C"/>
+<!-- hair behind -->
+<path d="M141 128c0-34 18-54 44-54s44 20 44 54c0 30 8 46 12 76H129c4-30 12-46 12-76z" fill="#2B1B2E"/>
+<!-- body -->
+<path d="M111 244c0-38 18-57 50-62h48c32 5 50 24 50 62z" fill="#3D5A98"/>
+<path d="M172 160h26v20c0 8-6 13-13 13s-13-5-13-13z" fill="#B9775A"/>
+<path d="M163 181l22 17 22-17 5 2-27 27-27-27z" fill="#E8EEFB"/>
+<!-- face -->
+<path d="M154 126c0-20 12-32 31-32s31 12 31 32c0 26-15 43-31 43s-31-17-31-43z" fill="#CF8E6D"/>
+<path d="M151 131c0-29 13-45 34-45s34 16 34 45c-9-6-17-16-22-28-9 13-26 20-46 28z" fill="#2B1B2E"/>
+<g class="e" fill="#2B1B2E"><circle cx="172" cy="135" r="3.2"/><circle cx="198" cy="135" r="3.2"/></g>
+<g fill="none" stroke="#2B1B2E" stroke-width="2"><circle cx="172" cy="135" r="9.5"/><circle cx="198" cy="135" r="9.5"/><path d="M181.500 134q3.500-2 7 0"/></g>
+<path d="M178 153q7 6 14 0" fill="none" stroke="#7C3F33" stroke-width="2.500" stroke-linecap="round"/>
+<!-- desk -->
+<rect x="52" y="244" width="266" height="11" rx="3" fill="#6B3F3A"/><path d="M76 255h10l-5 25h-8zM284 255h10l3 25h-8z" fill="#54302D"/>
+<!-- hands and laptop -->
+<ellipse class="h" cx="127" cy="238" rx="11" ry="7" fill="#CF8E6D"/><ellipse class="h h2" cx="243" cy="238" rx="11" ry="7" fill="#CF8E6D"/>
+<path d="M137 184h96a6 6 0 0 1 6 6l4 48H127l4-48a6 6 0 0 1 6-6z" fill="#F7F4F1"/><path d="M121 238h128v2a5 5 0 0 1-5 5H126a5 5 0 0 1-5-5z" fill="#CFC8C2"/>
+<path d="M177 203l-9 9 9 9M193 203l9 9-9 9" fill="none" stroke="#F4775E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- mug, plant -->
+<path d="M268 222h22v17a5 5 0 0 1-5 5h-12a5 5 0 0 1-5-5z" fill="#F7C948"/><path d="M290 227h4a5 5 0 0 1 0 11h-4" fill="none" stroke="#F7C948" stroke-width="3.500"/>
+<path d="M88 222c-16-4-20-17-18-29 13 3 19 13 18 29zM89 222c-4-18 3-31 14-37 6 14 0 29-14 37z" fill="#2F7D5B"/><path d="M74 220h30l-4 24H78z" fill="#FFFFFF"/>
+<!-- thoughts -->
+<circle cx="250" cy="91" r="4" fill="#fff"/><circle cx="260" cy="81" r="6" fill="#fff"/><circle cx="290" cy="54" r="32" fill="#fff"/>
+<g class="b b1"><path d="M273 42l17-7M273 42l17 12M273 42l17 30M273 66l17-31M273 66l17-12M273 66l17 6M290 35l18 19M290 54h18M290 72l18-18" stroke="#9FB0D6" stroke-width="1.800"/><g
